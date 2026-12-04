@@ -1,3 +1,10 @@
+<h1 align="center">
+  <img src="assets/icon.png" alt="" width="128"><br>
+  NetWatch
+</h1>
+
+<p align="center"><b>Live network speed and the apps using it, right in your Mac's menu bar.</b></p>
+
 <p align="center">
   <img src="assets/banner.png" alt="NetWatch — live network speed and the apps using it, right in your Mac's menu bar" width="100%">
 </p>
