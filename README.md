@@ -6,7 +6,7 @@
 <p align="center"><b>Live network speed and the apps using it, right next to your clock. For Mac and Windows.</b></p>
 
 <p align="center">
-  <img src="assets/banner.png" alt="NetWatch on a Mac menu bar and a Windows taskbar, with live speeds and the top apps" width="100%">
+  <img src="assets/tour/00-brand.gif" alt="The NetWatch icon drawing itself: a shield, a Wi-Fi signal and a pulse line" width="100%">
 </p>
 
 <p align="center">
@@ -46,21 +46,13 @@
 | **Light, dark or auto** | Follows your computer, or pick one. |
 | **Updates by itself** | New versions install quietly. Every update is signed and checked first. |
 
-## Screenshots
+## A closer look
 
-<p align="center">
-  <img src="assets/mac.png" alt="NetWatch on Mac: the full window and the small menu bar panel" width="100%">
-</p>
+<p align="center"><img src="assets/tour/00-brand-board.png" alt="The NetWatch icon: shield, signal and pulse, with the colour palette and type" width="100%"><img src="assets/tour/01-hero.png" alt="NetWatch: live network speed, right next to your clock" width="100%"><img src="assets/tour/02-menubar.png" alt="The speeds in the Mac menu bar and the quick-look panel" width="100%"><img src="assets/tour/03-apps.png" alt="Every app on the network, with pause, resume and quit" width="100%"><img src="assets/tour/04-live.gif" alt="A close-up of the live meter filling up as traffic grows" width="100%"><img src="assets/tour/05-usage.gif" alt="Usage history by day, month and year, with a calendar of busy days" width="100%"><img src="assets/tour/06-windows.png" alt="NetWatch on Windows 11: the taskbar, the quick panel and the main window" width="100%"><img src="assets/tour/07-windows-live.gif" alt="On Windows: hover the taskbar for a quick look, double-click to open everything" width="100%"><img src="assets/tour/08-features.gif" alt="Light and dark side by side, MB/s or Mbps, and more features" width="100%"></p>
 
-<p align="center">
-  <img src="assets/windows.png" alt="NetWatch on Windows: the full window, the quick panel and the speeds on the taskbar" width="100%">
-</p>
+<sub>Screens use sample data.</sub>
 
-<p align="center">
-  <img src="assets/styles.png" alt="The four graph styles on Mac and Windows: Meter, Bars, Wave and Off" width="100%">
-</p>
-
-<sub>Screenshots use sample data.</sub>
+<p align="center"><img src="assets/tour/09-closing.png" alt="One app for Mac and Windows. Download it free on GitHub, and support it if you like it." width="100%"></p>
 
 ## Install
 
