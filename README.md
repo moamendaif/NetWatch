@@ -58,23 +58,67 @@
 
 ### Mac
 
-1. **[Download NetWatch.dmg](https://github.com/moamendaif/NetWatch/releases/latest/download/NetWatch.dmg)** and open it.
+1. Download **[NetWatch.dmg](https://github.com/moamendaif/NetWatch/releases/latest/download/NetWatch.dmg)** (about 5 MB) and open it.
 2. Double-click **Install NetWatch.pkg**.
-3. The first time, macOS may say it can't verify the developer. This is normal for apps that don't come from the App Store. Click **Done**, then open
-   **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to NetWatch.
-4. Follow the installer and approve once with Touch ID, Apple Watch or your password.
-5. NetWatch opens by itself in the menu bar, next to the clock. Click the speeds for a quick look, or double-click them to see everything.
+
+#### The first time you open it: “Apple could not verify…”
+
+NetWatch is free and doesn’t come from the App Store, so its installer isn’t notarized by Apple. The first time you open it, macOS shows a message such as **“Install NetWatch.pkg” Not Opened** or **“Install NetWatch.pkg” can’t be opened because Apple cannot check it for malicious software**. This is expected. You allow it once, and macOS remembers your choice.
+
+1. In that message, click **Done** (or **OK**). Don’t click **Move to Trash**.
+2. Open the **Apple menu → System Settings → Privacy & Security**.
+3. Scroll down to **Security**. You’ll see **“Install NetWatch.pkg” was blocked to protect your Mac** (or *was blocked from use because it is not from an identified developer*). Click **Open Anyway**.
+   The button only appears for about an hour after you try to open the installer. If you don’t see it, double-click **Install NetWatch.pkg** again, then come back here.
+4. Enter your Mac password or use Touch ID when asked.
+5. One more message appears. Click **Open Anyway** (or **Open**). The installer starts.
+
+> **On macOS 14 Sonoma** there's a shortcut: Control-click (or right-click) **Install NetWatch.pkg**, choose **Open**, then click **Open** in the message. macOS 15 Sequoia removed this shortcut, so use the steps above there.
+
+#### Finish installing
+
+1. In the installer, click **Continue**, then **Install**.
+2. Approve once with Touch ID, Apple Watch or your password, then click **Close**.
+3. NetWatch opens by itself in the menu bar, next to the clock. Click the speeds for a quick look, or double-click them to see everything. You can eject the NetWatch disk image now.
+
+<details>
+<summary><b>What if macOS says the installer “is damaged and can’t be opened”?</b></summary>
+
+When you download from this page, this message usually comes from the download tag that macOS adds to the file, not from a broken file. To clear the tag:
+
+1. Eject the **NetWatch** disk image if it’s open (click ⏏ next to it in Finder).
+2. Open **Terminal**: press <kbd>⌘</kbd> + <kbd>Space</kbd>, type **Terminal** and press **Return**.
+3. Type `xattr -d com.apple.quarantine ` (with a space at the end), drag **NetWatch.dmg** from your Downloads folder into the Terminal window, and press **Return**. The line looks like this:
+   ```sh
+   xattr -d com.apple.quarantine ~/Downloads/NetWatch.dmg
+   ```
+4. Close Terminal, open **NetWatch.dmg** again and double-click **Install NetWatch.pkg**. If the “Apple could not verify” message appears, follow the steps above.
+
+If macOS says the file **contains malware**, don’t open it. Move it to the Trash and report the problem.
+</details>
 
 > **Requirements:** a Mac with Apple Silicon (M1 or later) running macOS 13 Ventura or later.
 
 ### Windows
 
-1. **[Download NetWatch-Setup.exe](https://github.com/moamendaif/NetWatch/releases/latest/download/NetWatch-Setup.exe)** and open it.
-2. Windows may show **"Windows protected your PC"**. This is normal for new apps that aren't signed by a big publisher yet. Click **More info**, then **Run anyway**.
-3. Click **Yes** when Windows asks to allow changes, then follow the setup.
-4. NetWatch starts on the taskbar, next to the clock. Hover over the speeds for a quick look, or double-click them to see everything.
+1. Download **[NetWatch-Setup.exe](https://github.com/moamendaif/NetWatch/releases/latest/download/NetWatch-Setup.exe)** (about 50 MB).
+2. **If your browser warns about the download.** The installer is new and isn’t signed with a paid certificate, so the browser may hold it back:
+   - **Microsoft Edge** says it *isn’t commonly downloaded*. Point to the download, click **…** (More actions) and choose **Keep**. If you see **Show more**, click it, then **Keep anyway**.
+   - **Google Chrome** says it’s *suspicious* or *may be dangerous*. In the downloads list, click **Keep** or **Download suspicious file**.
+3. Open the downloaded **.exe** file.
+4. **If Windows shows “Windows protected your PC”.** This blue window from Microsoft Defender SmartScreen appears for new apps and has only a **Don’t run** button at first. Click **More info**, check that the app name matches, then click **Run anyway**.
+5. **When Windows asks “Do you want to allow this app to make changes to your device?”**, click **Yes**. NetWatch needs admin rights to see the traffic of each app. It installs right away.
+6. Leave **Open NetWatch** ticked and click **Finish**.
+7. NetWatch starts on the taskbar, next to the clock, and from now on starts with Windows. Hover over the speeds for a quick look, or double-click them to see everything.
 
-> **Requirements:** Windows 11, 64-bit. Windows 10 may work, but hasn't been tested yet.
+<details>
+<summary><b>What if Windows says “Smart App Control blocked an app” or “Part of this app has been blocked”?</b></summary>
+
+Smart App Control is a Windows 11 security feature that blocks every app without a paid signature, and it has no **Run anyway** button. The only way to install is to turn it off: open **Start → Windows Security → App & browser control → Smart App Control settings** and choose **Off**, then run the installer again. On some Windows versions you can’t turn Smart App Control back on without resetting Windows, so decide whether that suits you first.
+</details>
+
+If Windows Security or your antivirus reports a **threat**, stop and [open an issue](https://github.com/moamendaif/NetWatch/issues).
+
+> **Requirements:** Windows 11, 64-bit (x64). Windows 10 may work, but hasn't been tested yet.
 
 ## Updates
 
